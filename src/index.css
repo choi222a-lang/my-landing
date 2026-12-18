@@ -1,0 +1,12 @@
+html {
+  min-width: 320px;
+  scroll-padding-top: 100px;
+}
+
+body {
+  min-width: 320px;
+}
+
+#root {
+  min-height: 100vh;
+}
